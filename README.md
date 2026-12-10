@@ -57,3 +57,36 @@ plt.show()
 df.to_csv("cleaned_titanic.csv", index=False)
 
 print("\nData Cleaning Completed Successfully!")
+
+
+INTERVIEW QUESTIONS
+
+1. Types of Missing Data
+MCAR (Missing Completely At Random)
+MAR (Missing At Random)
+MNAR (Missing Not At Random)
+2. Handling Categorical Variables
+
+Using Label Encoding, One-Hot Encoding, Ordinal Encoding.
+
+3. Normalization vs Standardization
+Normalization scales data between 0 and 1.
+Standardization converts data to mean = 0 and standard deviation = 1.
+4. Detecting Outliers
+Boxplots
+IQR Method
+Z-Score Method
+5. Why Preprocessing is Important?
+
+Improves data quality, model accuracy, and training efficiency.
+
+6. One-Hot vs Label Encoding
+One-Hot: Creates separate columns.
+Label: Assigns numeric values.
+7. Handling Data Imbalance
+Oversampling
+Undersampling
+SMOTE
+8. Can Preprocessing Affect Accuracy?
+
+Yes, proper preprocessing significantly improves model performance.
